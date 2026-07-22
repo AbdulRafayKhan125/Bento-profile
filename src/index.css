@@ -1,0 +1,84 @@
+@import "tailwindcss";
+@import 'remixicon/fonts/remixicon.css';
+
+@font-face {
+  font-family: 'Space Grotesk';
+  src: url('./assets/fonts/sgv.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+}
+
+*{
+    background-color: #FFF9FA;
+}
+
+
+.hlt{
+    background: #FF5202;
+    border-radius: 25px;
+}
+.hld{
+    border-radius: 25px;
+    background: #DDDDDD;
+}
+
+.tleft{
+    background-color: #0266FF;
+}
+.tright{
+    background-color: blue;
+}
+.bleft{
+    background-color: #FF5202;
+}
+.bright{
+    background-color: #0266FF;
+}
+.hrm{
+    background: #262626;
+}
+.eyebrow{
+    font-family: 'Space Grotesk', sans-serif;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 2rem;
+    line-height: 20px;
+    color: #FFF9FA;
+    background: transparent;
+}
+.headline{
+    font-family: 'Space Grotesk', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 4rem;
+    line-height: 60px;
+    color: #FFF9FA;
+    background: transparent;
+
+}
+img{
+    background: transparent;
+}
+span{
+    font-family: 'Space Grotesk', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 60px;
+    background: transparent;
+    color: #26262686;
+}
+.p{
+    background: transparent;
+    font-size: 1rem;
+    color:#FFF9FA;   
+}
+i{
+    background: transparent;
+    position:absolute;
+    top: 88%;
+    left: 6%;
+    border-radius: 50%;
+    color: #26262686;
+    border:3px solid #26262686;
+    font-weight: 300;
+}
