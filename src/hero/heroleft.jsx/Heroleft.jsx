@@ -9,11 +9,12 @@ const Heroleft = () => {
           <p className='p px-5'>Rafay — building fast, full-stack web apps and AI-powered tools
 from Rawalpindi/Islamabad. 2+ years turning ideas into working products.</p>
           <span className="text-[7vw] absolute top-80 left-1.5 "> CODER</span>
-          <i class="ri-arrow-right-up-line "></i>
+          <i class="a ri-arrow-right-up-line "></i>
           <img src="./src/assets/pic.png" className='rounded-3xl transparent relative bottom-32.5 left-24' alt="" />
         </div>
-        <div className="hld h-[29%] w-[90%] ">
-          <h1 className="bg-transparent">SKILLS & <br />STACK</h1>        </div>
+        <div className="hld relative h-[29%] w-[90%] ">
+          <i class="f  ri-arrow-left-up-line"></i>
+          <h1 className="ss mt-28 ml-5">SKILLS & <br />STACK</h1>        </div>
     </div>
   )
 }

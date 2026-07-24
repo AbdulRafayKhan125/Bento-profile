@@ -7,11 +7,10 @@
   font-weight: 400;
   font-style: normal;
 }
-
-*{
+html,body{
     background-color: #FFF9FA;
+    font-family: 'Space Grotesk', sans-serif;
 }
-
 
 .hlt{
     background: #FF5202;
@@ -23,10 +22,7 @@
 }
 
 .tleft{
-    background-color: #0266FF;
-}
-.tright{
-    background-color: blue;
+    background-color: #4083e7;
 }
 .bleft{
     background-color: #FF5202;
@@ -54,7 +50,7 @@
     line-height: 60px;
     color: #FFF9FA;
     background: transparent;
-
+    letter-spacing: -4px;
 }
 img{
     background: transparent;
@@ -71,14 +67,74 @@ span{
     background: transparent;
     font-size: 1rem;
     color:#FFF9FA;   
+    letter-spacing: -1px;
 }
-i{
+.a{
     background: transparent;
     position:absolute;
-    top: 88%;
-    left: 6%;
+    top: 90%;
+    left: 4%;
     border-radius: 50%;
     color: #26262686;
     border:3px solid #26262686;
     font-weight: 300;
+        height: 40px;
+    width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+}
+.f{
+    background: transparent;
+    position:absolute;
+    top: 8%;
+    left: 85%;
+    border-radius: 50%;
+    color: #26262686;
+    border:3px solid #26262686;
+    font-weight: 300;
+        height: 40px;
+    width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+}
+.f1{
+    background: transparent;
+    position:absolute;
+    bottom: 6%;
+    right: 2%;
+    border-radius: 50%;
+    color: #26262686;
+    border:3px solid #26262686;
+    font-weight: 300;
+    height: 40px;
+    width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+}
+.f2{
+    background: transparent;
+    position:absolute;
+    top: 8%;
+    left: 4%;
+    border-radius: 50%;
+    color: #26262686;
+    border:3px solid #26262686;
+    font-weight: 300;
+    height: 40px;
+    width: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2rem;
+}
+.ss{
+    background:transparent;
+    letter-spacing: -4px;
+
 }
